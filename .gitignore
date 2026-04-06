@@ -1,0 +1,8 @@
+.env
+vendor/
+node_modules/
+public/assets/css/app.css
+public/assets/js/app.js
+*.log
+.DS_Store
+Thumbs.db
